@@ -9,6 +9,10 @@ Candidates considered:
 
 Winner: candidate 1 -- the betrayal is specific to 12%: it promises
 double digits, then reveals it was 1% in disguise all along.
+
+Revision note: the final wording keeps the disguise reveal before the
+PR punchline, so the excuse reads as one breathless alibi rather than
+two separate jokes competing for the same beat.
 """
 
 import os
